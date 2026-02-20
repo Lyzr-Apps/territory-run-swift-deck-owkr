@@ -1,0 +1,37 @@
+{
+  "workflow": {
+    "nodes": [
+      {
+        "id": "input_node",
+        "type": "Input",
+        "label": "Project Specification",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "code_gen_agent",
+        "type": "Agent",
+        "label": "Code Generation Agent",
+        "nodeCategory": "agent",
+        "agent_id": "6998875f044581b388fa2df8",
+        "model": "gpt-4.1",
+        "provider": "openai"
+      },
+      {
+        "id": "output_node",
+        "type": "Output",
+        "label": "Generated Project Code",
+        "nodeCategory": "end"
+      }
+    ],
+    "edges": [
+      {
+        "source": "input_node",
+        "target": "code_gen_agent"
+      },
+      {
+        "source": "code_gen_agent",
+        "target": "output_node"
+      }
+    ]
+  }
+}

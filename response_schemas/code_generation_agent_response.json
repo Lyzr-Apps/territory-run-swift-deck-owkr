@@ -1,0 +1,32 @@
+{
+  "agent_name": "Code Generation Agent",
+  "agent_id": "6998875f044581b388fa2df8",
+  "description": "Generates the complete TerritoryRun full-stack project including Node.js backend (server.js, gameEngine.js with flood-fill, anti-cheat, GPS-to-tile conversion, tick loop), React + Vite frontend (App.jsx, gameRenderer.js with Canvas rendering, GPS interpolation, minimap), networking layer, and README with deploy instructions. Produces clean, modular, fully working code with no placeholders.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "generated_files": [
+      {
+        "file_path": "string",
+        "language": "string",
+        "content": "string",
+        "description": "string"
+      }
+    ],
+    "summary": "string",
+    "file_count": "number"
+  },
+  "example_response": {
+    "generated_files": [
+      {
+        "file_path": "sample string",
+        "language": "sample string",
+        "content": "sample string",
+        "description": "sample string"
+      }
+    ],
+    "summary": "sample string",
+    "file_count": 0
+  }
+}

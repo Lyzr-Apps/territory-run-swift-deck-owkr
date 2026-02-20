@@ -1,0 +1,12 @@
+{
+  "agent_name": "Code Generation Agent",
+  "agent_id": "6998875f044581b388fa2df8",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "generated_files": "array of {file_path: string, language: string, content: string, description: string}",
+    "summary": "string",
+    "file_count": "number"
+  }
+}
